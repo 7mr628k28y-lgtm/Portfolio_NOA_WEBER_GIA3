@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang='fr'>
+    <head>
+        <title>Portfolio</title>
+
+        <link rel="shortcut icon" href="Designer-3.png">
+
+        <link rel="stylesheet" href="CSSportfolio.css">
+
+        <script src="Activité.js"></script> 
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+     </head>
+
+
+<body>
+    <header>
+        <h1 style="color: white; font-size: 30px; font-weight:bold" id="titre">PORTFOLIO Noa WEBER</h1>
+        <img src="Baniereactivite.png" alt="image parcours" style="width:1200px; height: 390px;" id="imagebaniere">
+        <h1 style="color: white; font-size: 24px; font-weight:bold">Activités Extra-scolaires</h1>
+    </header>
+
+    <div>
+       <p style="text-align: left; color: #162f4b !important;">J'accorde beaucoup d'importance aux activités extrascolaires, car elles permettent de développer des qualités importantes comme l'endurance, la confiance en soi et le sens des responsabilités.<br>
+        Elles complètent les apprentissages scolaires et contribuent à l'épanouissement personnel.<br>
+        Pour moi, elles sont essentielles à un bon équilibre et au développement de chacun.</p>
+    <hr>
+    </div>
+
+    <div class="containeractivite">
+        <p style="font-weight: bold; text-align: left; font-size: 20px;">Cliquez pour découvrir mes activités :</p>
+        <div class="containeractivite">
+            <div class="bloc-image">
+                <img id="monImage" src="" style="width:400px; height:250px; border-radius:12px; background-color: #d0d0d0; display: block;">
+                <div class="boutons-activite">
+                    <button onclick="Activite('Hockey')">Hockey</button>
+                    <button onclick="Activite('Pompier')">Pompier</button>
+                    <button onclick="Activite('Vélo')">Vélo</button>
+                    <button onclick="Activite('Randonnée')">Randonnée</button>
+                    <button onclick="Activite('Musculation')">Musculation</button>
+                </div>
+            </div>
+        </div>
+            <p id="description-text" style="max-width:300px; font-family:'Georgia',serif; font-size:15px; line-height:1.8; color:#ffffff;"></p>
+    </div>
+
+    <hr>
+
+    <footer>
+        <h1 style="color: rgb(5, 0, 109); font-size: 30px; font-weight:bold"><b>Navigation</b></h1>
+
+        <a class="mon-bouton" href="Accueil.html"
+                target="_blank">ACCUEIL</a> 
+
+    </footer>
+
+</body> 
+</html>
